@@ -1,0 +1,25 @@
+{
+  "images": [
+    {
+      "filename": "flag.png",
+      "idiom": "universal"
+    },
+    {
+      "filename": "flag_it.png",
+      "idiom": "universal",
+      "locale": "it"
+    },
+    {
+      "filename": "flag_pt.png",
+      "idiom": "universal",
+      "locale": "pt"
+    }
+  ],
+  "info": {
+    "author": "xcode",
+    "version": 1
+  },
+  "properties": {
+    "localizable": true
+  }
+}
